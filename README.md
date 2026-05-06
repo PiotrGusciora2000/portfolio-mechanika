@@ -41,11 +41,10 @@
 - Inspekcja układu dolotowego → wykryto zsuniętą / podwiniętą mufę na kolektorze
 - Nieszczelność → zasysanie „lewego powietrza”
 - Zaburzony skład mieszanki (szczególnie odczuwalny na LPG)
-- Dodatkowo: nieszczelność pokrywy zaworów → zwiększone zużycie oleju
 
 ### Wniosek
 
-Rozszczelniony dolot + układ odmy = niestabilna praca silnika + korekty mieszanki poza zakresem
+Rozszczelniony dolot + niesprawny układ odmy = niestabilna praca silnika + korekty mieszanki poza zakresem
 
 ---
 
