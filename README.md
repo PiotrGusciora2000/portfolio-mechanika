@@ -204,3 +204,132 @@ Rozszczelniony dolot + niesprawny układ odmy = niestabilna praca silnika + kore
   - zwiększone zużycie oleju  
   - nieprawidłową pracę układu odmy  
   - zaburzenia podciśnienia w układzie dolotowym  
+
+
+# 🔧 Diagnostyka i naprawa układu hamulcowego TRW (zacisk pływający)
+
+## 📸 Etapy
+
+**Stan początkowy / zużyty zacisk:**
+<img width="2268" height="4032" alt="1" src="https://github.com/user-attachments/assets/5cefd978-5d6c-4c6f-90c4-58beec7e3db8" />
+
+**Demontaż i prace serwisowe:**
+<img width="2268" height="4032" alt="3" src="https://github.com/user-attachments/assets/0793393a-d3a6-4173-8718-f5b62c7befc6" />
+<img width="1080" height="1920" alt="2-2" src="https://github.com/user-attachments/assets/b165ebe1-99c9-431e-bb7f-ed6e7be733f9" />
+<img width="2268" height="4032" alt="2" src="https://github.com/user-attachments/assets/ba048664-5f82-4b55-9adc-ccb6e34e30b2" />
+
+
+**Montaż przewodu:**
+<img width="2268" height="4032" alt="4" src="https://github.com/user-attachments/assets/7c125601-0d38-46d8-8530-4f502ea662a0" />
+
+**Efekt końcowy:**
+<img width="2268" height="4032" alt="20251125_194027" src="https://github.com/user-attachments/assets/1325a18a-2e99-4899-982d-b367c3168a97" />
+
+---
+
+## ❗ Problem / objawy
+
+- Zużyty i skorodowany zacisk hamulcowy TRW  
+- Zużyte prowadnice oraz osłony prowadnic  
+- Brak klipsa zabezpieczającego przewód hamulcowy  
+- Niekompatybilny zestaw sprężyn montażowych  
+- Uszkodzona nakrętka przewodu hamulcowego  
+- Ryzyko zapowietrzenia układu ABS podczas naprawy  
+- Ryzyko nierównomiernej pracy hamulca i zużycia klocków  
+
+---
+
+## 🔍 Diagnostyka / analiza
+
+- Identyfikacja zacisku:
+  - TRW BHW231/BHW232  
+  - konstrukcja pływająca  
+
+- Weryfikacja kompatybilności części:
+  - analiza budowy klocków hamulcowych  
+  - identyfikacja zintegrowanych sprężyn w klockach  
+  - stwierdzenie braku potrzeby stosowania dodatkowych sprężyn zewnętrznych  
+
+- Ocena stanu mechanicznego jarzma:
+  - zużycie prowadnic
+  - zużycie osłon gumowych prowadnic 
+
+- Kontrola hydrauliki:
+  - brak klipsa zabezpieczającego przewód  
+  - ryzyko przemieszczania przewodu podczas pracy zawieszenia  
+  - analiza ryzyka zapowietrzenia modułu ABS  
+
+- Ocena uszkodzonego połączenia:
+  - zdeformowana nakrętka przewodu hamulcowego  
+  - brak możliwości standardowego demontażu  
+
+---
+
+## 🔧 Wykonane działania
+
+- Demontaż starego zacisku hamulcowego  
+- Wymiana zacisku TRW na nowy egzemplarz  
+- Wymiana przewodów elastycznych układu hamulcowego  
+- Przełożenie twardego przewodu hamulcowego do nowego zacisku  
+
+- Wymiana:
+  - prowadnic zacisku  
+  - osłon prowadnic  
+
+- Smarowanie prowadnic odpowiednią ilością smaru silikonowego do układów hamulcowych  
+- Montaż brakującego klipsa przewodu hamulcowego  
+- Kontrola poprawnego ułożenia przewodu elastycznego  
+
+- Odpowietrzenie układu hamulcowego:
+  - kontrola poziomu płynu hamulcowego  
+  - uniknięcie zapowietrzenia pompy ABS  
+  - brak konieczności odpowietrzania modułu ABS przez VCDS  
+
+- Test szczelności:
+  - silnik uruchomiony  
+  - pełne obciążenie układu  
+  - brak wycieków płynu hamulcowego  
+
+- Awaryjny demontaż uszkodzonego połączenia:
+  - użycie kluczy 5-punktowych Yato  
+  - modyfikacja nakrętki (11 mm → 10 mm)  
+  - podgrzewanie połączenia palnikiem  
+  - bezpieczne odkręcenie przewodu bez uszkodzenia instalacji hydraulicznej  
+
+---
+
+## 🛠 Narzędzia i technologie
+
+- Klucze do przewodów hamulcowych  
+- Klucze 5-punktowe Yato  
+- Szlifierka kątowa  
+- Palnik do podgrzewania połączeń  
+- Smar silikonowy do układów hamulcowych  
+- Zestaw prowadnic i osłon zacisku  
+- Odpowietrzanie hydraulicznego układu hamulcowego  
+- Diagnostyka kompatybilności części TRW / OE  
+- Kontrola szczelności pod obciążeniem  
+
+---
+
+## ✅ Rozwiązanie / efekt
+
+- Przywrócenie prawidłowej pracy zacisku hamulcowego  
+- Eliminacja ryzyka blokowania klocków  
+- Przywrócenie poprawnej pracy prowadnic  
+- Usunięcie ryzyka wycieku płynu hamulcowego  
+- Poprawne zabezpieczenie przewodu hamulcowego  
+- Skuteczne odpowietrzenie układu bez zapowietrzenia modułu ABS  
+- Brak konieczności dodatkowej procedury odpowietrzania przez VCDS  
+- Brak wycieków po długoterminowej eksploatacji po naprawie  
+
+---
+
+## 🧠 Wnioski techniczne
+- Zużyte prowadnice wpływają na płynność pracy zacisku pływającego  
+- Brak kontroli poziomu płynu podczas odpowietrzania może doprowadzić do zapowietrzenia pompy ABS  
+- Uszkodzone połączenia hydrauliczne mogą wymagać niestandardowych metod demontażu  
+- Prawidłowe smarowanie prowadnic ma kluczowe znaczenie dla pracy i trwałości zacisku  
+- Test szczelności pod pełnym ciśnieniem roboczym pozwala zweryfikować poprawność naprawy w rzeczywistych warunkach  
+
+
