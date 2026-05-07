@@ -333,3 +333,148 @@ Rozszczelniony dolot + niesprawny układ odmy = niestabilna praca silnika + kore
 - Test szczelności pod pełnym ciśnieniem roboczym pozwala zweryfikować poprawność naprawy w rzeczywistych warunkach  
 
 
+
+# Projekt: Regeneracja i przygotowanie jarzma zacisku hamulcowego VW OE 357615125C
+
+## ❗ Problem / objawy
+
+- Zaawansowana korozja powierzchniowa jarzma zacisku hamulcowego
+- Zanieczyszczenie gniazd prowadnic oraz powierzchni prowadzenia klocków
+- Konstrukcja jarzma bez blaszek prowadzących — klocek ślizga się bezpośrednio po jarzmie
+- Występowanie luzów w zamiennikach prowadnic 8,0 mm
+- Konieczność zachowania geometrii powierzchni roboczych pod kątem swobodnego przesuwu klocka
+
+## 📸 Etapy prac
+
+### 1. Stan początkowy — skorodowane jarzmo
+<img width="2268" height="4032" alt="20251210_140719" src="https://github.com/user-attachments/assets/451b1d87-e9d4-4c68-9b9e-986e0a8de46a" />
+<img width="2268" height="4032" alt="20251210_140730" src="https://github.com/user-attachments/assets/7faa2584-9496-4a0b-ad03-e8efa666e536" />
+
+
+### 2. Czyszczenie mechaniczne i usuwanie korozji
+<img width="2268" height="4032" alt="20251217_120314" src="https://github.com/user-attachments/assets/d36c893b-7a86-43ac-afb9-4c75abc123ba" />
+<img width="2268" height="4032" alt="20251217_120320" src="https://github.com/user-attachments/assets/71cdd334-d7e7-427b-9250-e22180a19ba7" />
+
+
+### 3.6. Efekt końcowy po regeneracji i nałożeniu emalii
+<img width="2268" height="4032" alt="20251217_160048" src="https://github.com/user-attachments/assets/4090b461-b16b-4855-bbdc-21753ddd34c9" />
+<img width="2268" height="4032" alt="20251217_160052" src="https://github.com/user-attachments/assets/23693a83-e325-4b1e-b20d-fcf0913296ee" />
+
+
+
+## 🔎 Diagnostyka / analiza
+
+- Identyfikacja materiału jarzma jako żeliwo (OE VW 357615125C)
+- Weryfikacja średnicy prowadnic:
+  - prowadnice 8,0 mm powodowały nadmierny luz
+  - właściwa średnica prowadnicy: 8,4 mm
+- Potwierdzenie poprawnego spasowania prowadnic:
+  - brak luzów
+  - swobodny ruch
+  - poprawne wsunięcie w gnieździe
+- Identyfikacja obszarów krytycznych:
+  - powierzchnie ślizgowe klocków
+  - krawędzie robocze jarzma
+  - gniazda prowadnic
+- Analiza ryzyka:
+  - zmiana geometrii powierzchni roboczych
+  - zapiekanie klocków
+  - przegrzanie materiału podczas obróbki
+
+---
+
+## 🔧 Wykonane działania
+
+### Czyszczenie mechaniczne
+
+- Usunięcie korozji szczotkami drucianymi na wkrętarce
+- Zastosowanie ściernicy włókninowej Clean&Strip:
+  - wyłącznie poza strefami roboczymi
+  - bez ingerencji w prowadnice klocków i gniazda prowadnic
+- Ręczne czyszczenie powierzchni prowadzenia klocków:
+  - papier ścierny
+  - usuwanie nalotu i zadziorów
+  - delikatna obróbka krawędzi
+
+### Czyszczenie gniazd prowadnic
+
+- Czyszczenie gniazd prowadnic trzpieniem nylonowym na wkrętarkę
+- Usuwanie zabrudzeń bez zmiany średnicy otworów
+
+### Odtłuszczanie
+
+- Wstępne czyszczenie acetonem
+- Końcowe odtłuszczanie alkoholem izopropylowym (IPA)
+
+### Zabezpieczenie antykorozyjne
+
+- Rezygnacja z:
+  - konserwacji podwozia
+  - powłok bitumicznych
+  - wosków ochronnych
+- Przygotowanie powierzchni pod lakier wysokotemperaturowy
+- Maskowanie:
+  - gniazd prowadnic
+  - powierzchni ślizgowych klocków
+
+### Modyfikacja prowadnicy
+
+- Analiza konieczności skrócenia prowadnicy 8,4 mm
+- Przygotowanie procesu obróbki:
+  - miniszlifierka akumulatorowa
+  - cienka tarcza tnąca
+  - cięcie impulsowe w krótkich seriach
+  - kontrola temperatury materiału
+- Planowana obróbka końcowa:
+  - wykonanie fazy 45°
+  - wygładzenie końcówki
+  - kontrola ruchu prowadnicy „na sucho”
+
+---
+
+## 🛠 Narzędzia i technologie
+
+- Wkrętarka + szczotki druciane
+- Ściernica włókninowa Clean&Strip
+- Papier ścierny
+- Trzpień / wycior nylonowy
+- Miniszlifierka akumulatorowa FERM
+- Szlifierka kątowa
+- Imadło ślusarskie
+- Aceton
+- Alkohol izopropylowy (IPA)
+- Lakier wysokotemperaturowy
+- Smary do układów hamulcowych:
+  - ceramiczne
+  - silikonowe do prowadnic
+
+---
+
+## ✅ Rozwiązanie / efekt
+
+- Oczyszczenie jarzma z aktywnej korozji i zabrudzeń
+- Zachowanie geometrii powierzchni roboczych
+- Przygotowanie powierzchni pod trwałą powłokę wysokotemperaturową
+- Eliminacja ryzyka zastosowania nieodpowiednich powłok ochronnych
+- Potwierdzenie poprawnego doboru prowadnic 8,4 mm względem wadliwych zamienników 8,0 mm
+- Opracowanie bezpiecznej procedury skracania prowadnicy bez przegrzewania materiału
+
+---
+
+## 🧠 Wnioski techniczne
+
+- Jarzma bez blaszek prowadzących wymagają bardzo wysokiej dokładności powierzchni prowadzenia klocków
+- Powłoki bitumiczne i konserwacje podwozia są nieodpowiednie dla elementów układu hamulcowego ze względu na:
+  - gromadzenie zanieczyszczeń
+  - ryzyko przegrzewania
+  - możliwość zmiany geometrii powierzchni roboczych
+- Czyszczenie agresywnymi narzędziami może prowadzić do:
+  - przegrzania żeliwa
+  - uszkodzenia powierzchni ślizgowych
+  - problemów z pracą klocka
+- Nylonowe wyciory pozwalają bezpiecznie czyścić gniazda prowadnic bez ryzyka zmiany tolerancji
+- Prowadnice wymagają zachowania fabrycznej geometrii fazy wejściowej dla poprawnej współpracy z uszczelnieniami i gniazdem
+
+---
+
+
