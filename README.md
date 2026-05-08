@@ -477,4 +477,170 @@ Rozszczelniony dolot + niesprawny układ odmy = niestabilna praca silnika + kore
 
 ---
 
+# Projekt: Pomiar bicia piasty przedniego koła przy użyciu czujnika zegarowego
 
+## ❗ Problem / objawy
+
+- Podejrzenie nierównomiernej pracy układu hamulcowego
+- Ryzyko występowania drgań podczas hamowania
+- Konieczność weryfikacji osiowości piasty przed montażem elementów układu hamulcowego
+- Diagnostyka potencjalnego źródła bicia tarczy hamulcowej
+
+---
+
+## 🔎 Diagnostyka / analiza
+
+- Wykonano pomiar bicia osiowego piasty przedniego koła przy użyciu czujnika zegarowego
+- Zweryfikowano:
+  - stan powierzchni styku
+  - osiowość piasty
+  - płynność obrotu
+- Czujnik ustawiono względem powierzchni roboczej piasty
+- Wykonano pełny obrót piasty z obserwacją zmian wskazań
+- Zidentyfikowano bicie osiowe na poziomie około:
+  - **0,03 mm**
+- Wykluczono:
+  - luzy montażowe czujnika
+  - błędne ustawienie podstawy pomiarowej
+  - zabrudzenia powierzchni pomiarowej
+  <img width="1685" height="920" alt="image" src="https://github.com/user-attachments/assets/f572a9ac-bd61-43f6-a762-962ddc4eefde" />
+
+
+---
+
+## 🔧 Wykonane działania
+
+- Oczyszczenie powierzchni pomiarowej piasty
+- Stabilny montaż czujnika zegarowego
+- Wyzerowanie czujnika przed rozpoczęciem pomiaru
+- Kontrolowany obrót piasty
+- Analiza maksymalnych odchyleń wskazań
+- Dokumentacja wyniku pomiaru
+
+---
+
+## 🛠 Narzędzia i technologie
+
+- Czujnik zegarowy 0,01 mm
+- Statyw / uchwyt pomiarowy
+- Narzędzia ręczne
+- Diagnostyka osiowości elementów wirujących
+- Kontrola bicia osiowego
+
+---
+
+## ✅ Rozwiązanie / efekt
+
+- Potwierdzenie niewielkiego bicia osiowego piasty:
+  - około 0,03 mm
+- Weryfikacja stanu piasty przed dalszym montażem układu hamulcowego
+- Eliminacja ryzyka montażu nowych elementów na nieweryfikowanej powierzchni
+- Uzyskanie punktu odniesienia do dalszej diagnostyki układu hamulcowego
+
+---
+
+## 🧠 Wnioski techniczne
+
+- Nawet niewielkie bicie piasty może wpływać na:
+  - bicie tarczy hamulcowej
+  - drgania podczas hamowania
+  - nierównomierne zużycie elementów układu hamulcowego
+- Pomiar piasty przed montażem nowych tarcz pozwala uniknąć błędnej diagnozy nowych części
+- Dokładność montażu i czystość powierzchni mają kluczowe znaczenie dla wiarygodności pomiaru
+- Czujnik zegarowy umożliwia precyzyjną ocenę geometrii elementów wirujących bez demontażu piasty
+
+---
+
+# Projekt: Diagnostyka i zabezpieczenie przegubu napędowego po wykryciu nieszczelności osłony
+
+## ❗ Problem / objawy
+
+- Wykryta nieszczelność osłony przegubu napędowego podczas inspekcji przy innej naprawie
+- Nieprawidłowo zamontowana opaska Oetiker na osłonie przegubu
+- Zsunięcie osłony przegubu z powierzchni uszczelniającej
+- Wyrzucenie smaru z wnętrza przegubu
+- Ryzyko dostania się:
+  - piasku,
+  - wilgoci,
+  - soli drogowej,
+  - zanieczyszczeń do wnętrza przegubu
+<img width="1080" height="2280" alt="Screenshot_20260501_090658_Gallery" src="https://github.com/user-attachments/assets/b8a0f974-249b-4ef3-a02a-0fc17a59ca82" />
+<img width="1080" height="1460" alt="Screenshot_20260501_090715_Gallery" src="https://github.com/user-attachments/assets/772086bc-6f22-470a-bd0e-2470c1f2ea85" />
+
+---
+
+## 🔎 Diagnostyka / analiza
+
+- Zidentyfikowano:
+  - zsunięcie osłony przegubu,
+  - nieprawidłowe osadzenie opaski zaciskowej,
+  - wyciek smaru z przegubu napędowego
+- Zweryfikowano stan:
+  - gumowej osłony,
+  - powierzchni uszczelniającej,
+  - wnętrza przegubu
+- Stwierdzono brak oznak:
+  - zatarcia,
+  - hałasów,
+  - obecności zanieczyszczeń wewnątrz przegubu
+- Naprawa została wykonana odpowiednio wcześnie:
+  - przed sezonem zimowym,
+  - przed dostaniem się piasku i soli do wnętrza przegubu
+
+---
+
+## 🔧 Wykonane działania
+
+- Demontaż wadliwie zamontowanej opaski Oetiker
+- Oczyszczenie:
+  - osłony przegubu,
+  - powierzchni uszczelniającej,
+  - pozostałości starego smaru
+- Kontrola stanu gumowej osłony przegubu
+- Uzupełnienie świeżego smaru do przegubu
+- Montaż nowej opaski Oetiker
+- Prawidłowe zaciśnięcie opaski zaciskarką
+- Zastosowanie preparatu konserwującego do elementów gumowych:
+  - zabezpieczenie przed parceniem,
+  - profilaktyka starzenia materiału
+- Usunięcie nadmiaru preparatu po aplikacji
+
+---
+
+## 🛠 Narzędzia i technologie
+
+- Zaciskarka do opasek Oetiker
+- Opaska Oetiker
+- Smar do przegubów napędowych
+- Środki czyszczące / odtłuszczające
+- Preparat konserwujący do gum i uszczelek
+- Inspekcja wizualna układu napędowego
+
+---
+
+## ✅ Rozwiązanie / efekt
+
+- Przywrócenie szczelności osłony przegubu
+- Zabezpieczenie przegubu przed:
+  - wilgocią,
+  - piaskiem,
+  - solą drogową,
+  - korozją i zużyciem mechanicznym
+- Uniknięcie kosztownej naprawy obejmującej:
+  - demontaż półosi,
+  - wymianę przegubu,
+  - ingerencję w elementy zawieszenia,
+  - konieczność późniejszej geometrii / zbieżności
+- Zachowanie sprawnego przegubu dzięki szybkiej diagnostyce i interwencji profilaktycznej
+
+---
+
+## 🧠 Wnioski techniczne
+
+- Nawet niewielkie przesunięcie osłony przegubu może bardzo szybko doprowadzić do utraty smaru i uszkodzenia przegubu
+- Nieprawidłowo zaciśnięta opaska Oetiker może powodować zsunięcie osłony podczas pracy zawieszenia i układu napędowego
+- Wczesna diagnostyka pozwala uniknąć kosztownych napraw układu napędowego
+- Obecność piasku i soli w przegubie znacząco przyspiesza zużycie bieżni oraz elementów roboczych
+- Profilaktyczna konserwacja elementów gumowych może wydłużyć trwałość osłon przegubów
+
+---
